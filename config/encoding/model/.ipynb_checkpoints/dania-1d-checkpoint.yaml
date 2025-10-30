@@ -1,0 +1,66 @@
+name: dania-1d
+inner_image_dim: 8
+inner_image_size: 128
+token_dim: 8
+tokenizer:
+  name: perceiver_interp
+  inner_image_dim: 8
+  inner_image_size: 128
+  flattened_inner_image_size: 
+  depth: 3
+  num_channels: 1
+  hidden_dim: 64
+  cross_heads: 8
+  latent_heads: 8
+  cross_dim_head: 64
+  token_dim_head: 64
+  weight_tie_layers: False
+  decoder_ff: False
+  use_query_residual: False
+  output_dim: 1
+  input_dim: 1
+  max_freq: 4
+  num_freq: 12
+  use_norm: False
+  encode_geo: False
+  type: attn
+  alibi_cross_heads: 8
+  positional_encoding_type: nerf
+  grid_positional_encoding: False
+  start_latent_grid_size: 64
+  rope: 0
+magvit:
+  model:
+    name: magvit2_1d
+    image_size: 128
+    inner_image_size: 128
+    time_size: 50
+    layers:
+      - residual
+      - compress_space
+      - residual
+      - compress_space  
+      - residual
+      - compress_space  
+      - residual
+      - compress_space  
+      - residual
+      - compress_time
+      - residual
+    residual_conv_kernel_size: 3
+    channels: 8
+    init_dim: 64
+    max_dim: 128
+    dim_cond: [1, 50, 128]
+    dim_cond_expansion_factor: 4.
+    input_conv_kernel_size: [7, 7]
+    output_conv_kernel_size: [3, 3]
+    pad_mode: "circular"
+    attn_dim_head: 32
+    attn_heads: 8
+    attn_dropout: 0.
+    linear_attn_dim_head: 8
+    linear_attn_heads: 16
+    flash_attn: True
+    separate_first_frame_encoding: False
+    token_dim: 8

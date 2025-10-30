@@ -1,0 +1,65 @@
+defaults:
+  - _self_
+  - data: null
+  - model: null
+  - optim: null
+  - inr: null
+  - wandb: null
+
+data:
+  dir: '/lustre/fsn1/projects/rech/ywo/urv67cz/data/'
+
+model:
+  name:
+  num_channels: 1
+  token_dim: 16
+  image_size: 64
+
+optim:
+  name: vae
+  epochs: 500
+  batch_size_train: 32
+  batch_size_val: 32
+  lr: 1e-3
+  kl_weight: 5e-4
+  weight_decay: 0.001
+  method: "AdamW"
+  lr_scheduler: "cosine"
+  loss: relmse
+  accumulate_gradients: 1
+  beta1: 0.9
+  beta2: 0.999
+  clip_grad_norm: 1
+  lr_min: 1e-7
+  warmup: 1
+  warmup_steps: 1000
+  irr: 1
+
+cuda:
+  cpu: 0
+  world_size: 2
+  global_rank: 0  # or 1, 2, 3 in each process
+  local_rank: 0   # or 1, 2, 3 on the same node
+  n_gpu_per_node: 4
+  n_nodes: 1
+  node_id: 0
+  is_master: true  # only for global_rank=0
+  multi_node: true
+  multi_gpu: true
+  amp: true
+  compile: true
+
+wandb:
+  entity: "spatiotemp-isir"
+  project: enma
+  use_wandb: true
+  name: 
+  id: 
+  dir:
+  sweep_id:
+  saved_checkpoint : False
+  checkpoint_path :
+  activate: 1
+  tags: 
+    - vae
+    - jz

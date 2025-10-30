@@ -1,0 +1,26 @@
+*.pyc
+*.bak
+*.dat
+*.dir
+*.png
+*.err
+*.out
+*.git
+*.ipynb
+*_cases.py
+outputs/
+notebooks/
+
+enma.egg-info/
+
+xp*
+slurm_run/
+*.DS_Store
+*pymp*
+tmp*
+bash-jz/
+
+# Baseline experiments and configs remain local
+baseline.py
+config/process/baselines/
+src/enma/baselines/

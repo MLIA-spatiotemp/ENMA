@@ -1,0 +1,4 @@
+dt: 0.2
+dx: 0.125
+dataset_name: advection
+seed: 123

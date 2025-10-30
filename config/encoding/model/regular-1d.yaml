@@ -1,0 +1,19 @@
+name: regular-1d
+image_size: 128
+token_dim: 8
+layers:
+  - residual
+  - compress_space
+  - residual
+  - compress_space  
+  - residual
+  - compress_space  
+  - residual
+residual_conv_kernel_size: 7
+channels: 1
+init_dim: 8
+max_dim: 128
+num_groups: 8
+input_conv_kernel_size: [7, 7]
+output_conv_kernel_size: [7, 7]
+pad_mode: circular

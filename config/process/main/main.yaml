@@ -1,0 +1,70 @@
+defaults:
+  - _self_
+  - data: null
+  - optim: null
+  - model: null
+  - wandb: null
+
+data:
+  dir: '/lustre/fsn1/projects/rech/ywo/urv67cz/data/'
+  irr_sub: True
+  input_len_test: 3
+  icl_train: 1
+
+model:
+  vae_embed_dim: 8
+  num_tokens: 16
+  model_type: "flow"
+
+optim:
+  epochs: 1000
+  batch_size_train: 64
+  batch_size_val: 64
+  lr: 1e-3
+  weight_decay: 0.0001
+  method: "AdamW"
+  lr_scheduler: "cosine"
+  warmup_steps: 500
+  lr_min: 1e-5
+  clip_grad_norm: 1.
+  beta1: 0.9
+  beta2: 0.95
+  warmup: 'linear'
+  accumulate_gradients: 1
+  use_ema: False
+  ema_rate: 0.9999 
+  min_noise: 1e-3
+
+cuda:
+  cpu: 0
+  world_size: 2
+  global_rank: 0  # or 1, 2, 3 in each process
+  local_rank: 0   # or 1, 2, 3 on the same node
+  n_gpu_per_node: 4
+  n_nodes: 4
+  node_id: 0
+  is_master: true  # only for global_rank=0
+  multi_node: true
+  multi_gpu: true
+  amp: true
+  compile: true
+
+wandb:
+  use_wandb: True
+  entity: "spatiotemp-isir"
+  project: enma
+  name:
+  load_run_name:
+  id: 
+  dir:
+  activate: 1
+  sweep_id:
+  saved_checkpoint : False
+  checkpoint_path : "/lustre/fswork/projects/rech/ywo/urv67cz/logs/enma/vae"
+  tags: 
+    - vae
+    - jz
+
+hydra:
+  job:
+    chdir: true  

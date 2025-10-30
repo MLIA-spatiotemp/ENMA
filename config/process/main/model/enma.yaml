@@ -1,0 +1,38 @@
+name: enma
+
+# model
+depth: 6
+embed_dim: 512
+dim_ffn: 2048 # 1024
+dropout: 0
+num_heads: 8
+norm_first: true
+qk_norm: true
+norm: rms
+activation: swiglu
+patch_size: [1,1,1]
+
+# attention
+flex_attn: false
+kv_cache: 1
+
+# pos embed
+pos_embed: 'sin'
+num_frames: 10
+
+# rope
+rotary: true
+theta: 10000
+axes_dim_st: [16,24,24]
+axes_dim_s: [32,32]
+use_liger_rope: true
+
+# ada layer norm
+temp_mixer_rank: 24
+
+# diffusion 
+diffloss_d: 3
+diffloss_w: 512 # 768 
+diffusion_batch_mul: 4
+num_iter: 8
+num_sample_steps: 5

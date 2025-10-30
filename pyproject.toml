@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enma"
+version = "0.0.1"
+description = "ENMA: a foundation model for parametric PDEs forecasting"
+authors = [
+    {name = "Armand Kassai", email = "kassai@isir.upmc.fr"},
+    {name = "Lise Le Boudec", email = "lise.leboudec@isir.upmc.fr"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "einops",
+    "hydra-core",
+    "wandb",
+    "torch",
+    "pandas",
+    "matplotlib",
+    "scipy",
+    "h5py",
+    "torchdiffeq",
+    "timm",
+    "diffusers",
+    "transformers",
+    "beartype",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+enma = "src/enma"

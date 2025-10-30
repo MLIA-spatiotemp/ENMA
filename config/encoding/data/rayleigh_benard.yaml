@@ -1,0 +1,10 @@
+dt: 
+dx:
+dataset_name: rayleigh_benard
+seed: 123
+irr_sub: 1
+different_dt: 0
+window_stride: 5
+num_steps: 20
+start_time_step: 0
+end_time_step: 200

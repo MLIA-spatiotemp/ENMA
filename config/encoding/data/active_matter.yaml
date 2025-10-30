@@ -1,0 +1,6 @@
+dt: 
+dx:
+dataset_name: active_matter
+seed: 123
+irr_sub: 1
+different_dt: 0
