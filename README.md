@@ -11,14 +11,17 @@
   </a>
 </p>
 
-<a href="https://itsakk.github.io/">Armand Kassaï Koupaï</a><sup>1,*</sup>,
-<a href="https://2ailesb.github.io/">Lise Le Boudec</a><sup>1,*</sup>,
+<a href="https://itsakk.github.io/">Armand Kassaï Koupaï</a><sup>1,&ast;</sup>,
+<a href="https://2ailesb.github.io/">Lise Le Boudec</a><sup>1,&ast;</sup>,
 <a href="https://scholar.google.com/citations?hl=en&user=fKlo-lUAAAAJ">Louis Serrano</a><sup>1</sup>,
 <a href="https://pages.isir.upmc.fr/gallinari/">Patrick Gallinari</a><sup>1,2</sup><br>
 
 <sup>1</sup> Sorbonne Université, CNRS, ISIR, F-75005 Paris, France<br>
 <sup>2</sup> Criteo AI Lab, Paris, France<br>
-<sup>*</sup> Equal contribution.
+<sup>&ast;</sup> Equal contribution.
+
+</div>
+
 
 </div>
 
