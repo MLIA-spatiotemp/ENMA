@@ -4,7 +4,6 @@
 
 <p align="center">
 
-<p align="center">
   <a href="https://arxiv.org/pdf/2506.06158">
     <img src="https://img.shields.io/badge/ArXiv-2512.14169-%23840707.svg" alt="ArXiv">
   </a>
