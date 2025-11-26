@@ -21,7 +21,7 @@
 <sup>&ast;</sup> Equal contribution.
 
 </div>
-We present *ENMA*, a neural operator model for time-dependent parametric PDEs using an autoregressive generation, without any quantization. ENMA is able to perform dynamics forecasting in a compressed-space and can generalize to unseen PDE parameters in an in-context manner.
+We present ENMA, a neural operator model for time-dependent parametric PDEs using an autoregressive generation, without any quantization. ENMA is able to perform dynamics forecasting in a compressed-space and can generalize to unseen PDE parameters in an in-context manner.
 
 
 ## 1. Environment
