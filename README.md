@@ -3,17 +3,25 @@
 <h1>Autoregressive transformer for generative neural PDE operators.</h1>
 
 <p align="center">
-
-  <a href="https://arxiv.org/pdf/2506.06158">
-    <img src="https://img.shields.io/badge/ArXiv-2512.14169-%23840707.svg" alt="ArXiv">
+  <a href="https://arxiv.org/abs/2506.06158">
+    <img src="https://img.shields.io/badge/ArXiv-2506.06158-%23840707.svg" alt="ArXiv">
   </a>
   <a href="https://enma-pde.github.io/">
     <img src="https://img.shields.io/badge/Webpage-ENMA-%237CB4F7.svg" alt="ENMA Webpage">
   </a>
 </p>
 
-Paper: [*ENMA: Tokenwise Autoregression for Generative Neural PDE Operators*](https://arxiv.org/pdf/2506.06158) — NeurIPS 2025. 
-✨ Accepted as SPOTLIGHT ✨
+<a href="https://itsakk.github.io/">Armand Kassaï Koupaï</a><sup>1,*</sup>,
+<a href="https://2ailesb.github.io/">Lise Le Boudec</a><sup>1,*</sup>,
+<a href="https://scholar.google.com/citations?hl=en&user=fKlo-lUAAAAJ">Louis Serrano</a><sup>1</sup>,
+<a href="https://pages.isir.upmc.fr/gallinari/">Patrick Gallinari</a><sup>1,2</sup><br>
+
+<sup>1</sup> Sorbonne Université, CNRS, ISIR, F-75005 Paris, France<br>
+<sup>2</sup> Criteo AI Lab, Paris, France<br>
+<sup>*</sup> Equal contribution.
+
+</div>
+
 
 ## 1. Environment
 
