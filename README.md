@@ -1,7 +1,20 @@
-# ENMA
+<div align="center">
 
-Autoregressive transformer for generative neural PDE operators.  
-Paper: [*ENMA: Tokenwise Autoregression for Generative Neural PDE Operators*](https://arxiv.org/pdf/2506.06158) — NeurIPS 2025.
+<h1>Autoregressive transformer for generative neural PDE operators.</h1>
+
+<p align="center">
+
+<p align="center">
+  <a href="https://arxiv.org/pdf/2506.06158">
+    <img src="https://img.shields.io/badge/ArXiv-2512.14169-%23840707.svg" alt="ArXiv">
+  </a>
+  <a href="https://enma-pde.github.io/">
+    <img src="https://img.shields.io/badge/Webpage-ENMA-%237CB4F7.svg" alt="ENMA Webpage">
+  </a>
+</p>
+
+Paper: [*ENMA: Tokenwise Autoregression for Generative Neural PDE Operators*](https://arxiv.org/pdf/2506.06158) — NeurIPS 2025. 
+✨ Accepted as SPOTLIGHT ✨
 
 ## 1. Environment
 
